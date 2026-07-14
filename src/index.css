@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+/* ══════════════════════════════════════════════════════════════════════════════
+   AUTH COLOR TOKEN SYSTEM
+   Change any variable below to retheme the entire auth UI instantly.
+   ══════════════════════════════════════════════════════════════════════════════ */
+:root {
+  /* ── Page backgrounds ──────────────────────────────────────────────────── */
+  --auth-bg:           #F6F6F5;   /* full-screen outer bg (off-white)         */
+  --auth-bg-secondary: #F4F8FC;   /* card header & footer (light blue-grey)   */
+
+  /* ── Card surface ──────────────────────────────────────────────────────── */
+  --auth-card-bg:      #FFFFFF;   /* login / forgot-password card (pure white)*/
+
+  /* ── Action buttons ────────────────────────────────────────────────────── */
+  --auth-btn-bg:       #b8d7ec;   /* primary button background                */
+  --auth-btn-text:     #1A5FA8;   /* primary button label & icon colour       */
+  --auth-btn-hover:    #adc9e7;   /* primary button hover state               */
+
+  /* ── Input fields ──────────────────────────────────────────────────────── */
+  --auth-input-bg:     #F0F4F8;   /* input surface                            */
+  --auth-input-border: #D8E6F4;   /* input border (rest state)                */
+  --auth-input-focus:  #c3d9ef;   /* input border (focus state)               */
+
+  /* ── Typography ─────────────────────────────────────────────────────────── */
+  --auth-text-primary:   #1A202C; /* headings & main text                     */
+  --auth-text-secondary: #718096; /* subtitles, labels, helper text           */
+  --auth-text-link:      #1A5FA8; /* "Forgot password?" and similar links     */
+
+  /* ── Accent / brand ────────────────────────────────────────────────────── */
+  --auth-accent:       #1A5FA8;   /* logo circle bg, active states, step ring */
+  --auth-accent-light: #D8E6F4;   /* light tint for icon backgrounds          */
+}
+
+/* ── Base resets ─────────────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin:                    0;
+  font-family:               'Inter', system-ui, -apple-system, sans-serif;
+  background:                var(--auth-bg);
+  -webkit-font-smoothing:    antialiased;
+  -moz-osx-font-smoothing:   grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
